@@ -49,3 +49,6 @@ docs/generated-docs-manifest.txt
 # Doxygen generated files
 docs/doxygen/html/
 docs/doxygen/latex/
+
+# out-of-tree build artifacts
+build
